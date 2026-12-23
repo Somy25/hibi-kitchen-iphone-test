@@ -1,0 +1,15 @@
+{
+  "id": "./",
+  "name": "ひびの台所 実機検証版",
+  "short_name": "ひびの台所検証",
+  "lang": "ja",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#faf9f3",
+  "theme_color": "#194c3b",
+  "icons": [
+    {"src":"hibi-192.png","sizes":"192x192","type":"image/png"},
+    {"src":"hibi-512.png","sizes":"512x512","type":"image/png"}
+  ]
+}
